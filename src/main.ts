@@ -5,7 +5,7 @@ import { isDiscountable } from "./models/DiscountableProduct";
 import { calculateTax } from "./utils/taxCalculator";
 import { sortByPrice, sortByName } from "./utils/sortProducts";
 
-// ONE ARRAY, TWO KINDS OF PRODUCTS: ALLOWED BECAUSE BOTH ARE PRODUCTS
+// ONE ARRAY AND TWO KINDS OF PRODUCTS ARE ALLOWED
 const inventory: Product[] = [
   new PhysicalProduct("SOCCER-101", "Nike Soccer Jersey", 85.99, 0.3),
   new PhysicalProduct("SOCCER-102", "Adidas Soccer Ball", 35.50, 0.45),
